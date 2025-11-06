@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.island {
+  font-family: "Island Moments", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.halant {
+  font-family: "Halant", serif;
+  font-weight: 400;
+  font-style: normal;
+}
